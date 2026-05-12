@@ -1,0 +1,16 @@
+{
+  "name": "Towards Your Dream",
+  "short_name": "TYD",
+  "description": "A Usars! product. Crafted by Mathura. Multi-goal study tracker with spaced repetition, Command Centre, notes autofetch, and AI Goal Module Generator.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07090F",
+  "theme_color": "#F5B841",
+  "orientation": "portrait-primary",
+  "icons": [
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ],
+  "categories": ["education", "productivity"],
+  "screenshots": []
+}
